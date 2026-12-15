@@ -1,0 +1,1 @@
+Static HTML site. Cloudflare Pages build output is the repository root.
