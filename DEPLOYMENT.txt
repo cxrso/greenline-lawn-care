@@ -1,0 +1,1 @@
+GreenLine Lawn Care is deployed with Cloudflare Pages. Static site files are served from the repository root.
